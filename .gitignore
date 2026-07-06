@@ -9,3 +9,4 @@ reports/COBIT-REPORT-*
 reports/ISO14001-REPORT-*
 .agents/
 .gemini/
+push_to_github.py
