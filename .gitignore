@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+env/
+tests/temp_test_git_repo/
+reports/AGSA-AUDIT-*
+reports/COBIT-REPORT-*
+reports/ISO14001-REPORT-*
+.agents/
+.gemini/
